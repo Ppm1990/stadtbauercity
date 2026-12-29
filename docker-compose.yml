@@ -3,5 +3,5 @@ services:
     build: .
     container_name: stadtbauercity
     ports:
-      - "8080:8080"
+      - "8051:8080"
     restart: unless-stopped

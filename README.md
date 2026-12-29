@@ -8,7 +8,7 @@ Multiplayer-Echtzeit-Stadtbauspiel im Browser — inspiriert von SimCity, gemach
 docker compose up --build
 ```
 
-Dann im Browser öffnen: `http://<IP-des-Mini-PCs>:8080` (z. B. auf dem iPad `http://192.168.1.50:8080`).
+Dann im Browser öffnen: `http://<IP-des-Mini-PCs>:8051` (z. B. auf dem iPad `http://192.168.1.50:8051`).
 Einfach Name eingeben und mitspielen — alle sehen dieselbe Stadt in Echtzeit.
 
 ## Spielprinzip
