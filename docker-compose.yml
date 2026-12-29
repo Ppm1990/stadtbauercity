@@ -1,0 +1,7 @@
+services:
+  stadtbauercity:
+    build: .
+    container_name: stadtbauercity
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

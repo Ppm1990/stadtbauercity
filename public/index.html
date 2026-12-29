@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Stadtbauercity</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="join-overlay">
+  <div class="join-box">
+    <h1>🏙️ Stadtbauercity</h1>
+    <p>Baue mit anderen zusammen eine Stadt!</p>
+    <input id="name-input" maxlength="16" placeholder="Dein Name" autocomplete="off">
+    <button id="join-btn">Mitspielen</button>
+  </div>
+</div>
+
+<header id="topbar">
+  <div class="stat" id="stat-money" title="Geld der Stadt">0 €</div>
+  <div class="stat" id="stat-income" title="Einnahmen minus Kosten pro Runde">+0 €/Runde</div>
+  <div class="stat" id="stat-residents" title="Einwohner">0 Einwohner</div>
+  <div class="stat" id="stat-happy" title="Zufriedenheit der Bürger"></div>
+  <div class="stat" id="stat-tick" title="Runde">Runde 0</div>
+  <div id="players"></div>
+</header>
+
+<main id="main">
+  <div id="board-wrap">
+    <div id="board"></div>
+    <div id="cursors"></div>
+  </div>
+  <aside id="sidebar">
+    <div id="toolbar"></div>
+    <div id="chat-box">
+      <div id="chat-log"></div>
+      <div id="chat-input-row">
+        <input id="chat-input" maxlength="200" placeholder="Nachricht schreiben…" autocomplete="off">
+        <button id="chat-send">➤</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<div id="toast"></div>
+
+<script src="sprites.js"></script>
+<script src="client.js"></script>
+</body>
+</html>

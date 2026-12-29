@@ -1,0 +1,10 @@
+{
+  "name": "stadtbauercity",
+  "version": "1.0.0",
+  "description": "Multiplayer-Echtzeit-Stadtbauspiel im Browser (SimCity-Style, kid-friendly)",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "license": "MIT"
+}
